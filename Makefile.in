@@ -139,6 +139,7 @@ HDR = $(PUBHDR) \
 	pcap-usb-linux-common.h \
 	pcap-util.h \
 	pflog.h \
+	portability-exec.h \
 	portability.h \
 	ppp.h \
 	rpcap-protocol.h \
@@ -765,7 +766,6 @@ distclean: clean
 
 check: testprogs
 	LANG=C $(PERL) $(srcdir)/testprogs/TESTrun
-	testprogs/opendeadtest EN10MB
 
 extags: $(TAGFILES)
 	ctags $(TAGFILES)

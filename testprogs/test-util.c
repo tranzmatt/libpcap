@@ -5,6 +5,8 @@
  * SPDX-License-Identifier: BSD-2-Clause
  */
 
+#include <config.h>
+
 #include <pcap.h>
 #include <errno.h>
 #include <fcntl.h>
@@ -19,12 +21,10 @@
 // read() and close()
 #ifdef _WIN32
   #include "unix.h"
-#else
-  #include <unistd.h>
 #endif
 
 #include "test-util.h"
-#include "portability.h"
+#include "portability-exec.h"
 #include "extract.h"
 
 /*

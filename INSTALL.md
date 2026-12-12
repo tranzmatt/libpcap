@@ -152,6 +152,7 @@ You can get around this by installing GCC.
 	bpf_dump.c	    - BPF program printing routines
 	bpf_filter.c	    - BPF filtering routines
 	bpf_image.c	    - BPF disassembly routine
+	bpf_opcodes.h	    - BPF opcode arity guard definitions
 	charconv.c	    - Windows Unicode routines
 	charconv.h	    - Windows Unicode prototypes
 	config.guess	    - autoconf support
@@ -178,6 +179,7 @@ You can get around this by installing GCC.
 	testprogs/fcodetest.c       - test program for filter programs
 	testprogs/filtertest.c      - test program for filter expressions
 	testprogs/findalldevstest.c - test program for pcap_findalldevs()
+	testprogs/readtest.c        - test program for reading capture files
 	testprogs/test-util.c       - test program common routines
 	testprogs/test-util.h       - test program common prototypes
 	testprogs/translatetest.c   - test program for various translation functions
@@ -258,6 +260,7 @@ You can get around this by installing GCC.
 	portability-exec.h  - Portability declarations/definitions for executables
 	portability.h	    - Portability declarations/definitions
 	ppp.h		    - Point to Point Protocol definitions
+	releasetar.txt	    - the expected listing of a release tarball
 	rpcap-protocol.c    - RPCAP client/server common routines
 	rpcap-protocol.h    - RPCAP client/server common prototypes
 	savefile.c	    - offline support

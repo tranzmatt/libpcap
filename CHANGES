@@ -2,6 +2,8 @@ DayOfTheWeek, Month DD, YYYY / The Tcpdump Group
   Summary for 1.11.2 libpcap release (so far!)
     Source code:
       Fix argument places for three calls to pcapint_fmt_errmsg_for_errno.
+      pcap_sendpacket() now returns PCAP_ERROR_NOT_ACTIVATED for unactivated
+        handle.
     Capture file reading:
       Don't report an error for pcapng files that have two or more
        LINKTYPE_RAW IDBs (or two or more IDBs with any other linktype
@@ -15,6 +17,7 @@ DayOfTheWeek, Month DD, YYYY / The Tcpdump Group
         errors when read.
       tests: add tests for the Linux USB capture byte-swapping.
       CI: remove WinPcap and Visual Studio 2017 builds for Windows.
+      Makefile: Detect a "cd" failure in subshells.
 
 Tuesday, November 24, 2026 / The Tcpdump Group
   Summary for 1.11.1 libpcap release
